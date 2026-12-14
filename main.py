@@ -1,16 +1,16 @@
 import os
 from pathlib import Path
 
-ENTRY = (
-    "Sorry I'm late, my cat sat on my clean shirt, I changed, and she "
-    "sat on the spare too, so this is the shirt she rejected yesterday."
+EXCUSE = (
+    "Sorry I'm late, I got stuck behind a goose that had "
+    "right of way and absolutely knew it."
 )
 
 
-def main() -> None:
-    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-    output_dir.mkdir(parents=True, exist_ok=True)
-    (output_dir / "entry.txt").write_text(ENTRY, encoding="utf-8")
+def main():
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text(EXCUSE, encoding="utf-8")
 
 
 if __name__ == "__main__":
