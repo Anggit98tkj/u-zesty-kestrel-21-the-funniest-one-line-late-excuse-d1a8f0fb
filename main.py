@@ -2,8 +2,8 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Sorry I'm late, my elevator stopped at every floor for small talk "
-    "with neighbours I have successfully avoided for three years."
+    "Sorry I'm late, my cat sat on my clean shirt, I changed, and she "
+    "sat on the spare too, so this is the shirt she rejected yesterday."
 )
 
 
